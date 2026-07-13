@@ -1,0 +1,8 @@
+{
+  "name": "snaplus-netlify",
+  "version": "1.0.0",
+  "description": "Snaplus phishing simulation with Netlify Blobs",
+  "dependencies": {
+    "@netlify/blobs": "^1.0.0"
+  }
+}
